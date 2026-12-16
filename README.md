@@ -2,4 +2,4 @@
 
 **Manager Pemasaran Harmoni Grup Indonesia**
 
-![ttd](/img/ttdRusdin.jpg)
+![ttd](/img/rusdinTtd.jpg)
